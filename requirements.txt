@@ -1,0 +1,4 @@
+fastapi
+tavily-python
+python-dotenv
+pydantic

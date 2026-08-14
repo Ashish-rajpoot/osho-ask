@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ask Osho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+    <header>
+        <div class="brand">
+            <div class="logo">O</div>
+            <div>
+                <h1>Ask Osho</h1>
+                <p>Search-grounded perspectives from Osho-related sources</p>
+            </div>
+        </div>
+        <div id="apiStatus" class="status">Checking API…</div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">OSHO Q&amp;A</p>
+            <h2>Ask a real question.</h2>
+            <p class="intro">
+                Ask about fear, love, meditation, attachment, awareness,
+                relationships, mind or existence.
+            </p>
+
+            <div class="question-box">
+                <textarea id="question"
+                    maxlength="500"
+                    placeholder="Example: Why do I keep overthinking even when I know it is not helping me?"></textarea>
+                <div class="box-footer">
+                    <span id="count">0 / 500</span>
+                    <button id="askButton">Ask Osho</button>
+                </div>
+            </div>
+
+            <div class="examples">
+                <button>Why am I afraid of being alone?</button>
+                <button>What is meditation?</button>
+                <button>Why do I overthink?</button>
+                <button>What is true love?</button>
+            </div>
+        </section>
+
+        <section id="loading" class="panel hidden">
+            <div class="spinner"></div>
+            <h3 id="loadingTitle">Understanding your question…</h3>
+            <p id="loadingText">Preparing the search.</p>
+        </section>
+
+        <section id="answerPanel" class="answer-panel hidden">
+            <div class="eyebrow">OSHO PERSPECTIVE</div>
+            <h3 id="questionTitle"></h3>
+            <div id="answer" class="answer"></div>
+
+            <div class="sources">
+                <h4>Sources consulted</h4>
+                <div id="sources"></div>
+            </div>
+
+            <button id="another" class="outline">Ask another question</button>
+        </section>
+
+        <section id="errorPanel" class="panel error hidden">
+            <h3>We could not fetch the answer</h3>
+            <p id="errorText"></p>
+            <button id="retry" class="outline">Try again</button>
+        </section>
+    </main>
+
+    <footer>
+        Search results are used as evidence. Generated summaries are not presented as direct Osho quotations.
+    </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
